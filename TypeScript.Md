@@ -1,6 +1,16 @@
 ## TypeScript All Notes----
 * Link - https://www.youtube.com/watch?v=EPhKOPbrBk0&list=PL8p2I9GklV44fWXJGEsBvR_ylJClgdVAN
 
+## typescript-learning-journey/
+├── 01-basics/          # types, arrays, tuples, enums
+├── 02-functions/       # typed functions, overloads
+├── 03-interfaces-types/
+├── 04-generics/
+├── 05-utility-types/   # Partial, Pick, Omit, Record
+├── 06-node-express-ts/ # typed API
+├── 07-react-ts/        # typed components and hooks
+└── README.md
+
 ## What is TypeScript--
 * What is TypeScript - Better version of javascript, With more feature.
 
